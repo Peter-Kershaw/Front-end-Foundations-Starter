@@ -1,0 +1,17 @@
+div {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  margin: 5px;
+}
+
+button {
+  margin: 10px;
+}
+
+textarea {
+  height: 200px;
+}
